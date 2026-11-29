@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="index.css">
+    <meta charset="UTF-8">
+    <title>What day is it?</title>
+</head>
+<body>
+
+<img id="wednesday-img" src="img/h-day.jpg" alt="Wednesday" style="display: none;">
+<script>
+    const today = new Date().getDay();
+    // 0 = Sunday, 1 = Monday, 2 = Tuesday, 3 = Wednesday
+    if (today === 3) {
+        document.getElementById('wednesday-img').style.display = 'block';
+    }
+</script>
+
+<img id="thursday-20th-img" src="img/thurs-20th.jpeg" alt="Thursday the 20th" style="display: none;">
+<script>
+    const today = new Date();
+    // getDay() returns 0 for Sunday through 6 for Saturday (4 = Thursday)
+    const isThursday = today.getDay() === 4;
+    const isThe20th = today.getDate() === 20;
+    if (isThursday && isThe20th) {
+        document.getElementById('thursday-20th-img').style.display = 'block';
+    }
+</script>
+
+<img id="nov10-image" src="img/nov-10th.jpg" alt="November 10" style="display: none;">
+<script>
+    const today = new Date();
+    // getMonth() is zero-indexed (0 = Jan, 10 = Nov)
+    const isNovember = today.getMonth() === 10;
+    const is10th = today.getDate() === 10;
+    if (isNovember && is10th) {
+        document.getElementById('nov10-image').style.display = 'block';
+    }
+</script>
+
+<img id="nov14-image" src="img/nov-14th.jpg" alt="November 14" style="display: none;">
+<script>
+    const today = new Date();
+    // getMonth() is zero-indexed (0 = Jan, 10 = Nov)
+    const isNovember = today.getMonth() === 10;
+    const is14th = today.getDate() === 14;
+    if (isNovember && is14th) {
+        document.getElementById('nov14-image').style.display = 'block';
+    }
+</script>
+
+<img id="oct24-image" src="img/october-24th.jpeg" alt="October 24" style="display: none;">
+<script>
+    const today = new Date();
+    // getMonth() is zero-indexed (0 = Jan, 10 = Nov)
+    const isOctober = today.getMonth() === 9;
+    const is24th = today.getDate() === 24;
+    if (isOctober && is24th) {
+        document.getElementById('oct24-image').style.display = 'block';
+    }
+</script>
+
+</body>
+</html>
